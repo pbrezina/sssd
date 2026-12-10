@@ -16,3 +16,6 @@ roles:
 allowed_remote_resources:
     - https://raw.githubusercontent.com/fullsend-ai/fullsend/
     - https://raw.githubusercontent.com/fullsend-ai/agents/
+agents:
+  - name: review
+    model: openai/gpt-6.1-sol
